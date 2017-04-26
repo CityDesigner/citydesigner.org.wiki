@@ -4,7 +4,7 @@
 
 
 
-## Pending manifesto articles
+## Pending manifesto items
 
 - Education-first Design
 - Respect for Human-Scale
