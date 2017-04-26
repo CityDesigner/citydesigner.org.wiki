@@ -12,4 +12,4 @@
 - Community Breads Prosperity
 
 
-Please send all your comments and suggestions to [ilja@citydesigner.org](ilja@citydesigner.org)
+Please send all your suggestions and comments to [ilja@citydesigner.org](ilja@citydesigner.org)
