@@ -8,6 +8,8 @@
 
 - Education-first Design
 - Respect for Human-Scale
+- Self-Governance Trumps Reliance
+- Community Breads Prosperity
 
 
 Please send all your comments and suggestions to [ilja@citydesigner.org](ilja@citydesigner.org)
